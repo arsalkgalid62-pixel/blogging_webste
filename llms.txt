@@ -1,24 +1,14 @@
-# The Money Equation
 
-> US personal finance explained with real, sourced numbers. General education only — no personal financial advice.
-
-## Key facts
-- Featured article: Renting vs. Buying a Home in 2026 — The Real Math
-- Median US home price: $416,700 (NAR, October 2026)
-- 30-year fixed mortgage rate: 7.21% (Freddie Mac, November 25, 2026)
-- Owning: about $2,813/month all-in ($2,265 principal & interest + ~$548 tax, insurance, upkeep)
-- Renting a comparable home: about $1,384/month
-- Monthly gap: $1,429 in favour of renting on cash flow
-- Buying wins when you stay 7+ years and value stability.
 
 ## Articles
-- Renting vs. Buying a Home in 2026 — The Real Math
-- Best High-Yield Savings Accounts in the USA in 2026 — How to Choose
-- Best Free Checking Accounts in the USA 2026 — No Fees, No Traps
-- How to Save $500 on Groceries at Walmart in 2026
-- Best Credit Cards for Groceries in the USA in 2026
-- How to File Taxes for the First Time in the USA — Step by Step
-- How Much Does It Cost to Live in Texas in 2026? A Real Breakdown
-- Credit Card Debt: How to Pay It Off Faster in 2026
-- How I Saved $1,000 in 30 Days in the USA — A Realistic Plan
-- Financial Planning for New Parents in the USA — The First-Year Checklist
+
+- Renting vs. Buying a Home in 2026 — The Real Math — https://the-money-equation.vercel.app/articles/rent-vs-buy/
+- Best High-Yield Savings Accounts in the USA in 2026 — How to Choose — https://the-money-equation.vercel.app/articles/hysa/
+- Best Free Checking Accounts in the USA 2026 — No Fees, No Traps — https://the-money-equation.vercel.app/articles/free-checking/
+- How to Save $500 on Groceries at Walmart in 2026 — https://the-money-equation.vercel.app/articles/walmart-groceries/
+- Best Credit Cards for Groceries in the USA in 2026 — https://the-money-equation.vercel.app/articles/grocery-cards/
+- How to File Taxes for the First Time in the USA — Step by Step — https://the-money-equation.vercel.app/articles/first-taxes/
+- How Much Does It Cost to Live in Texas in 2026? A Real Breakdown — https://the-money-equation.vercel.app/articles/texas-cost/
+- Credit Card Debt: How to Pay It Off Faster in 2026 — https://the-money-equation.vercel.app/articles/debt-payoff/
+- How I Saved $1,000 in 30 Days in the USA — A Realistic Plan — https://the-money-equation.vercel.app/articles/save-1000/
+- Financial Planning for New Parents in the USA — The First-Year Checklist — https://the-money-equation.vercel.app/articles/new-parents/
