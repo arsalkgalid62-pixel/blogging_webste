@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="On $60,000 a year, the 28/36 rule caps your housing payment at $1,400 a month — about a $206,000 home with 20% down at today&#x27;s 7.21% rate. The full math, by down payment." />
+<link rel="canonical" href="https://the-money-equation.vercel.app/articles/afford-60k-salary/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="The Money Equation" />
+<meta property="og:title" content="How Much House Can I Afford on a $60k Salary? — The Money Equation" />
+<meta property="og:description" content="On $60,000 a year, the 28/36 rule caps your housing payment at $1,400 a month — about a $206,000 home with 20% down at today&#x27;s 7.21% rate. The full math, by down payment." />
+<meta property="og:url" content="https://the-money-equation.vercel.app/articles/afford-60k-salary/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="How Much House Can I Afford on a $60k Salary? — The Money Equation" />
+<meta name="twitter:description" content="On $60,000 a year, the 28/36 rule caps your housing payment at $1,400 a month — about a $206,000 home with 20% down at today&#x27;s 7.21% rate. The full math, by down payment." />
+<link rel="icon" href="data:," />
+<title>How Much House Can I Afford on a $60k Salary? — The Money Equation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;0,6..72,800;1,6..72,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#fcfcfa; --surface:#ffffff; --surface2:#f3f1ea;
+    --ink:#101613; --muted:#5b6560; --line:#e3ded2;
+    --green:#0e3b2e; --green2:#17604a; --green-soft:#e7f0ea;
+    --gold:#a96f0d; --gold-bg:#fdf0cd; --red:#9c2b1b;
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e120f; --surface:#161b17; --surface2:#1c231d;
+      --ink:#eef1ec; --muted:#9aa79e; --line:#2a332b;
+      --green:#8fd0b2; --green2:#a8dcc2; --green-soft:#1d2c23;
+      --gold:#e3b34e; --gold-bg:#2c2410; --red:#e08a7a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:16px;line-height:1.55}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--green2)}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+  h1,h2,h3,.serif{font-family:"Newsreader",Georgia,serif;letter-spacing:-.01em}
+  /* top strip */
+  .strip{background:var(--green);color:#eaf4ee;font-size:.82rem}
+  @media (prefers-color-scheme: dark){.strip{background:#122019;color:#cfe6d8}}
+  .strip .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding-top:8px;padding-bottom:8px}
+  .strip b{color:#fff}
+  @media (prefers-color-scheme: dark){.strip b{color:#fff}}
+  .strip .right{margin-left:auto;opacity:.9}
+  /* masthead */
+  .mast{border-bottom:3px double var(--line);padding:18px 0 14px}
+  .mast .wrap{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .wordmark{font-family:"Newsreader",Georgia,serif;font-weight:800;font-size:2rem;line-height:1;color:var(--ink);text-decoration:none}
+  .wordmark span{color:var(--green2)}
+  .tagline{color:var(--muted);font-size:.92rem;max-width:420px}
+  .mast .date{margin-left:auto;text-align:right;color:var(--muted);font-size:.85rem}
+  .mast .date b{color:var(--ink);display:block;font-size:.95rem}
+  /* nav */
+  nav.cats{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+  nav.cats .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+  nav.cats .wrap::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;min-height:2.5rem}
+  .chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+  @media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{color:#0e120f;background:var(--green)}}
+  .searchbox{margin-left:auto;flex:0 0 auto}
+  .searchbox input{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:.88rem;width:170px;min-height:2.5rem}
+  /* featured */
+  .featured{padding:26px 0 8px}
+  .kicker{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+  .featured-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+  .featured img{border-radius:var(--radius);aspect-ratio:3/2;object-fit:cover;width:100%}
+  .featured h1{font-size:clamp(1.9rem,4.5vw,2.9rem);line-height:1.08;margin:8px 0 10px;font-weight:800}
+  .featured p.lede{font-size:1.08rem;color:var(--muted);margin:0 0 14px}
+  .meta{font-size:.85rem;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
+  .verdict{background:var(--green-soft);border-radius:var(--radius);padding:14px 16px;margin:16px 0}
+  .verdict b{color:var(--green)}
+  @media (prefers-color-scheme: dark){.verdict b{color:var(--green)}}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;border:0;border-radius:10px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;min-height:3rem}
+  @media (prefers-color-scheme: dark){.btn{color:#0e120f}}
+  .btn.secondary{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+  .keynums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+  .keynums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .keynums b{display:block;font-size:1.15rem;font-family:"Newsreader",Georgia,serif}
+  .keynums span{font-size:.78rem;color:var(--muted)}
+  /* sections */
+  section{padding:30px 0}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:20px}
+  .sec-head h2{margin:0;font-size:1.65rem;font-weight:800}
+  .sec-head p{margin:0;color:var(--muted);font-size:.92rem}
+  /* article grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+  .card:hover{border-color:var(--green2)}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card .ph{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;font-family:"Newsreader",Georgia,serif;font-size:2.2rem;font-weight:800;color:#fff}
+  .card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .card h3{margin:0;font-size:1.18rem;line-height:1.25;font-weight:700}
+  .card p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+  .card .meta{margin-top:4px}
+  .pill{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--gold-bg);color:var(--gold);border-radius:6px;padding:3px 8px;align-self:flex-start}
+  .pill.green{background:var(--green-soft);color:var(--green)}
+  /* calculator */
+  .calc{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .calc label{font-size:.85rem;font-weight:700;display:block;margin:0 0 4px}
+  .calc input[type="number"]{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:10px 12px;font:inherit;margin-bottom:14px;min-height:2.75rem}
+  .calc input[type="range"]{width:100%;accent-color:var(--green2);min-height:2rem}
+  .calc-out{display:flex;flex-direction:column;gap:12px}
+  .outrow{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:8px}
+  .outrow b{font-family:"Newsreader",Georgia,serif;font-size:1.35rem}
+  .outrow span{color:var(--muted);font-size:.9rem}
+  .gapbox{border-radius:12px;padding:14px 16px;background:var(--gold-bg)}
+  .gapbox b{font-family:"Newsreader",Georgia,serif;font-size:1.5rem;color:var(--gold)}
+  .bars{margin-top:6px}
+  .bar-row{display:grid;grid-template-columns:86px 1fr 74px;gap:10px;align-items:center;font-size:.85rem;margin-bottom:8px}
+  .bar-track{background:var(--surface2);border-radius:6px;height:20px;overflow:hidden}
+  .bar-fill{height:100%;background:var(--green2);border-radius:6px}
+  .bar-fill.rent{background:var(--gold)}
+  /* roadmap */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .step .num{font-family:"Newsreader",Georgia,serif;font-size:2rem;font-weight:800;color:var(--green2)}
+  .step h3{margin:6px 0 8px;font-size:1.2rem}
+  .step p{margin:0;color:var(--muted);font-size:.93rem}
+  .step .price{margin-top:12px;font-weight:800}
+  .step.now{border:2px solid var(--green2)}
+  .badge{display:inline-block;background:var(--green);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:3px 8px}
+  @media (prefers-color-scheme: dark){.badge{color:#0e120f}}
+  .earn{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .earn .box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .earn h3{margin:0 0 8px;font-size:1.2rem}
+  .earn p,.earn li{color:var(--muted);font-size:.94rem}
+  .earn ul{margin:8px 0 0;padding-left:18px}
+  /* article reader */
+  #reader{display:none}
+  #reader.open{display:block}
+  .reader-head{padding:26px 0 0}
+  .reader-body{max-width:760px}
+  .reader-body h1{font-size:clamp(1.9rem,4.5vw,2.7rem);line-height:1.1;margin:10px 0}
+  .reader-body h2{font-size:1.5rem;margin:28px 0 8px}
+  .reader-body p{font-size:1.03rem}
+  .reader-body img.hero{border-radius:var(--radius);aspect-ratio:16/9;object-fit:cover;width:100%;margin:16px 0}
+  .reader-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}
+  .reader-body th,.reader-body td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+  .reader-body th{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .reader-body td.num,.reader-body th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .reader-body tr.total td{font-weight:800;border-top:2px solid var(--ink)}
+  .callout{background:var(--green-soft);border-radius:12px;padding:14px 16px;margin:16px 0}
+  .sources{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:26px}
+  .backbtn{margin:18px 0}
+  footer{border-top:3px double var(--line);margin-top:20px;padding:24px 0 40px;color:var(--muted);font-size:.88rem}
+  footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px}
+  footer h3{color:var(--ink);font-size:1rem;margin:0 0 8px;font-family:"DM Sans",sans-serif}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer li{margin:5px 0}
+  footer a{color:var(--muted);display:inline-block;padding:4px 0;min-height:2rem}
+  .disclaimer{background:var(--surface2);border-radius:12px;padding:14px 16px;margin-top:20px}
+  .hidden{display:none !important}
+  @media (max-width:860px){
+    .featured-grid,.calc,.earn{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr}
+    footer .cols{grid-template-columns:1fr}
+    .mast .date{margin-left:0;text-align:left}
+  }
+  @media (max-width:560px){
+    .grid{grid-template-columns:1fr}
+    .keynums{grid-template-columns:1fr 1fr 1fr;gap:6px}
+    .keynums b{font-size:1rem}
+    nav.cats .wrap{flex-wrap:wrap;overflow-x:visible}
+    .searchbox{margin-left:0;width:100%}
+    .searchbox input{width:100%}
+    .wordmark{font-size:1.65rem}
+  }
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+<style>
+.crumbs{border-bottom:1px solid var(--line);padding:10px 0;font-size:.88rem;color:var(--muted)}
+.crumbs a{color:var(--green2)}
+.crumbs span.sep{margin:0 6px}
+.related{margin:34px 0 8px;border-top:1px solid var(--line);padding-top:18px;max-width:760px}
+.related h2{font-size:1.3rem;margin:0 0 10px}
+.related ul{list-style:none;margin:0;padding:0}
+.related li{margin:10px 0}
+.related a{font-weight:700}
+.related span{color:var(--muted);font-size:.88rem}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How Much House Can I Afford on a $60k Salary?",
+      "description": "On $60,000 a year, the 28/36 rule caps your housing payment at $1,400 a month — about a $206,000 home with 20% down at today's 7.21% rate. The full math, by down payment.",
+      "datePublished": "2026-12-02",
+      "author": {
+        "@type": "Organization",
+        "name": "The Money Equation"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Money Equation"
+      },
+      "mainEntityOfPage": "https://the-money-equation.vercel.app/articles/afford-60k-salary/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://the-money-equation.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Housing",
+          "item": "https://the-money-equation.vercel.app/?cat=Housing"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How Much House Can I Afford on a $60k Salary?",
+          "item": "https://the-money-equation.vercel.app/articles/afford-60k-salary/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="strip"><div class="wrap">
+  <span><b>Free to start:</b> this blog runs at $0 — no domain, no paid hosting yet.</span>
+  <span class="right">New articles Mon, Wed &amp; Fri · US morning</span>
+</div></div>
+
+<header class="mast"><div class="wrap">
+  <div>
+    <a class="wordmark" href="/">The Money <span>Equation</span></a>
+    <div class="tagline">US personal finance with the actual numbers shown — no hype, no personal advice, just the math.</div>
+  </div>
+  <div class="date"><b>Wednesday, December 2, 2026</b>Edition No. 1 — Launch week</div>
+</div></header>
+<nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="/">Home</a><span class="sep">›</span><a href="/?cat=Housing">Housing</a><span class="sep">›</span><span>How Much House Can I Afford on a $60k Salary?</span></div></nav>
+<main><div class="wrap">
+<div class="reader-body">
+<div class="kicker">Housing</div>
+<h1>How Much House Can I Afford on a $60k Salary?</h1>
+<div class="meta"><span>Dec 2, 2026</span><span>·</span><span>6 min read</span><span>·</span><span>The Money Equation</span></div>
+<p>On a $60,000 salary, you can afford a home of about <strong>$206,000 with 20% down</strong> — or about <strong>$162,000 to $175,000 with a small down payment</strong> — if you have no other debts. That is the answer the 28/36 rule gives at today's 30-year mortgage rate of 7.21%, once property tax and insurance are counted. The rest of this article shows the math line by line, what your debts do to the number, and where in the country that budget actually buys a house.</p><h2>The 28/36 rule: your two ceilings</h2><p>Lenders size a mortgage with two debt-to-income ratios. The front-end ratio caps housing costs — principal, interest, property tax, homeowners insurance, and mortgage insurance (together called PITI) — at 28% of gross pay. The back-end ratio caps housing plus all other debts at 36%.</p><p>On $60,000 a year, gross pay is $5,000 a month, so the rule gives two hard numbers: <strong>$1,400 a month maximum for housing</strong> (28% of $5,000) and <strong>$1,800 a month maximum for housing plus all other debts</strong> (36% of $5,000). With little or no other debt, the $1,400 front-end ceiling is the one that binds. With a car payment or student loans, the $1,800 back-end ceiling takes over.</p><h2>Worked example: $60,000 salary, no other debts, 20% down</h2><p>Take a $200,000 home — close to the maximum this salary supports with a solid down payment. The rate is the Freddie Mac weekly average of <strong>7.21% for a 30-year fixed mortgage</strong>, as of November 25, 2026 (the next survey is due December 3, 2026). Property tax uses the national average effective rate of about 0.9% a year; insurance uses NerdWallet's May 2026 average of $1,480 a year ($123 a month) for $200,000 of dwelling coverage.</p><table><tr><th>Line item</th><th class="num">Monthly</th></tr><tr><td>Principal &amp; interest — $160,000 loan at 7.21%, 30-year fixed</td><td class="num">$1,087</td></tr><tr><td>Property tax — 0.9% of $200,000 a year</td><td class="num">$150</td></tr><tr><td>Homeowners insurance — $200,000 dwelling coverage</td><td class="num">$123</td></tr><tr class="total"><td>Total PITI</td><td class="num">$1,360</td></tr></table><p>That $1,360 is 27% of gross pay and sits $40 under the $1,400 ceiling. It leaves $3,640 a month for everything else — income tax, food, transport, savings — which is the point of the 28% rule: the mortgage is the biggest bill, not the only one. What the table does not include: closing costs (roughly 2–5% of the price, paid once at purchase), moving costs, and maintenance. A $200,000 home with $40,000 down still needs several thousand dollars beyond the down payment to close.</p><h2>How much house by down payment</h2><p>The less you put down, the smaller the home your $1,400 buys — mortgage insurance and a bigger loan eat the budget. All four rows use the same 7.21% rate, 0.9% property tax, and $123 a month insurance, and each lands within a few dollars of the $1,400 ceiling. PMI is estimated at 0.6% of the loan a year; FHA mortgage insurance is 0.55% a year plus a 1.75% upfront premium financed into the loan.</p><table><tr><th>Down payment</th><th class="num">Home price</th><th class="num">Cash needed</th><th class="num">Monthly PITI</th></tr><tr><td>20% — conventional, no PMI</td><td class="num">$206,000</td><td class="num">$41,200</td><td class="num">$1,397</td></tr><tr><td>10% — conventional</td><td class="num">$175,000</td><td class="num">$17,500</td><td class="num">$1,403</td></tr><tr><td>5% — conventional</td><td class="num">$166,000</td><td class="num">$8,300</td><td class="num">$1,398</td></tr><tr><td>3.5% — FHA</td><td class="num">$162,000</td><td class="num">$5,670</td><td class="num">$1,398</td></tr></table><p>The trade-off is stark: 20% down buys roughly $44,000 more house than an FHA loan on the same salary, because PMI and the larger loan consume the monthly budget. But saving $41,200 takes years on $60,000 — the FHA route's $5,670 down payment is why the program exists. Either way, “cash needed” understates the real bill: closing costs add roughly 2–5% of the price on top.</p><h2>What your other debts do to the budget</h2><p>The 36% back-end cap is $1,800 a month for housing plus all other debts, so every dollar of existing debt comes straight off your housing budget. With a $350 a month car payment, your maximum housing payment is $1,450 — still enough for the $200,000 example above. With a $500 a month student loan, it falls to $1,300, which buys a home of about $190,000 with 20% down — roughly $16,000 less. That is why clearing a car loan or card balance before house-hunting is often worth more than stretching for a bigger down payment; our guide to <a href="/articles/debt-payoff/">paying off credit card debt faster</a> covers the order of operations.</p><p>One more ceiling to know: the old “3× your salary” rule of thumb puts the answer at $180,000. It is a decent gut check, but it ignores rates entirely. At 7.21% the 28/36 math is the stricter and more useful test — and the one a lender will actually apply.</p><h2>Where $60,000 actually buys a house in 2026</h2><p>The national median existing-home price was <strong>$416,700 in October 2026</strong>, according to the National Association of Realtors (released November 12, 2026) — roughly double what $60,000 affords. A median-priced home with 20% down at 7.21% costs about $2,265 a month in principal and interest alone, and about $2,786 all-in with tax and insurance: 56% of a $5,000 gross monthly pay. That is the affordability gap in one number, and it is why the national median is the wrong benchmark for this salary.</p><p>Location changes the picture, but it does not close the gap. The same NAR release puts the October 2026 median at $324,300 in the Midwest and $360,900 in the South, versus $519,600 in the Northeast and $624,300 in the West. Even the Midwest median needs about $1,763 a month in principal and interest alone with 20% down — already over the $1,400 ceiling before tax and insurance. So on $60,000 the realistic search is for below-median homes, which are far more common in the Midwest and South than on the coasts. If Texas is on your list, our <a href="/articles/texas-cost/">Texas cost-of-living breakdown</a> shows how far $60,000 stretches there.</p><p>Before committing to buy at all, run the <a href="/articles/rent-vs-buy/">rent-versus-buy comparison</a> for your market — in 2026's rate environment, renting is the cheaper monthly choice in most of the US, and the gap is widest exactly where prices are highest.</p><h2>FAQ</h2><p><strong>Can I buy a house on a $60,000 salary?</strong> Yes — about $162,000 to $206,000 depending on your down payment, if you have little other debt. With a 20% down payment and no other debts, the 28/36 rule supports roughly $206,000 at the current 7.21% rate.</p><p><strong>How much down payment do I need on $60,000 a year?</strong> There is no fixed dollar minimum — it depends on the home price. A conventional loan can go as low as 3% down, and an FHA loan needs 3.5%. On a $162,000 home, 3.5% is $5,670, but a smaller down payment means mortgage insurance and a smaller home for the same monthly budget.</p><p><strong>What mortgage payment can I afford on $60,000?</strong> No more than $1,400 a month for housing costs under the 28% rule — and no more than $1,800 a month for housing plus all other debts under the 36% rule. The lower of the two caps applies.</p><p><strong>Is $60,000 enough to buy a house in 2026?</strong> In much of the Midwest and South, yes, if you shop below the local median and have a down payment saved. In the Northeast and West, where medians run $519,600 and $624,300, a $60,000 salary generally buys a condo or a home well below the median — or nothing at all without a much larger down payment.</p><h2>Bottom line</h2><p>On $60,000, your housing budget is $1,400 a month, which buys roughly a $206,000 home with 20% down or about $162,000 with an FHA loan at today's 7.21% rate. Debts shrink that number dollar for dollar, and location decides whether the budget buys a house or a compromise. Save the down payment first, clear the monthly debts second, and let the 28/36 math — not a listing price — set your ceiling.</p><p class="sources">Sources: Freddie Mac Primary Mortgage Market Survey (30-year fixed 7.21%, November 25, 2026); National Association of Realtors existing-home sales release (median $416,700, October 2026, released November 12, 2026); NerdWallet homeowners insurance averages ($1,480 a year for $200,000 dwelling coverage, updated May 6, 2026). Property tax uses the national average effective rate of about 0.9% a year; PMI and FHA mortgage insurance figures are estimates and vary by lender, credit score, and state. This article is general education, not personal financial advice.</p>
+</div>
+<aside class="related"><h2>Keep reading</h2><ul>
+    <li><a href="/articles/rent-vs-buy/">Renting vs. Buying a Home in 2026 — The Real Math</a> <span>· Housing · 9 min read</span></li>
+    <li><a href="/articles/grocery-cards/">Best Credit Cards for Groceries in the USA in 2026</a> <span>· Credit &amp; Debt · 6 min read</span></li>
+    <li><a href="/articles/first-taxes/">How to File Taxes for the First Time in the USA — Step by Step</a> <span>· Taxes · 8 min read</span></li>
+    <li><a href="/articles/texas-cost/">How Much Does It Cost to Live in Texas in 2026? A Real Breakdown</a> <span>· Cost of Living · 8 min read</span></li>
+</ul></aside>
+<a class="btn secondary backbtn" href="/">← All articles</a>
+</div></main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h3>The Money Equation</h3><p>US personal finance explained with the numbers shown. Started free — no domain, no paid hosting — because content and traffic come first.</p></div>
+    <div><h3>Topics</h3><ul><li><a href="/?cat=Housing">Housing</a></li><li><a href="/?cat=Banking">Banking &amp; savings</a></li><li><a href="/?cat=Credit%20%26amp%3B%20Debt">Credit &amp; debt</a></li><li><a href="/?cat=Taxes">Taxes</a></li></ul></div>
+    <div><h3>Companion channel</h3><ul><li>The Money Equation on YouTube — the Rent vs. Buying video version of our featured article</li><li>New articles Mon, Wed &amp; Fri, US morning</li></ul></div>
+  </div>
+  <div class="disclaimer"><strong>Disclaimer:</strong> Everything on The Money Equation is general financial education only — not personal financial, tax, or legal advice, and not a recommendation to buy any product. Numbers are dated and sourced in each article; rates and prices change, so verify current figures before acting, and consider a licensed professional for decisions about your own money.</div>
+  <p style="margin-top:14px">© 2026 The Money Equation · Photos: suburban home via Boundless resource page; grocery photo via Now To Love; Austin skyline © Sean Pavone; budgeting desk via SwiftThreads; credit cards via Factinate/Wikimedia Commons.</p>
+</div></footer>
+</body>
+</html>
